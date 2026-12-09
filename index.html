@@ -186,13 +186,6 @@ html:not([data-theme="dark"]) .bottom-nav .active{color:#427a38}
 [hidden]{display:none!important}
 @media(max-width:650px){.cloud-login .btn,.cloud-choice-actions .btn{width:100%}.cloud-account{align-items:stretch;flex-direction:column}.cloud-account .btn{width:100%}}
 </style>
-<style id="flloro-group-identity">
-.flloro-signature{display:inline-flex;align-items:baseline;justify-content:center;flex-wrap:wrap;gap:.3em;font-family:inherit;font-size:12px;font-weight:400;letter-spacing:.025em;line-height:1.5;color:inherit;opacity:.78;text-transform:none}
-.flloro-signature strong{font-family:inherit;font-size:inherit;font-weight:650;letter-spacing:0;text-transform:none;color:inherit}
-.flloro-endorsement{display:block;text-align:center;padding:12px 8px;margin-top:12px;border-top:1px solid currentColor;border-color:rgba(128,128,128,.2)}
-.flloro-signature.flloro-compact{display:flex;justify-content:flex-start;font-size:11px;margin-top:4px;letter-spacing:0}
-@media(max-width:480px){.flloro-signature{font-size:11px}.flloro-endorsement{margin-top:8px;padding:10px 4px}}
-</style>
 <style id="flloro-palette-2026">
 /* Flloro Group — identidade visual 2026-12 */
 :root{--flloro-bg:#09090b;--flloro-panel:#141416;--flloro-raised:#1e1b25;--flloro-line:#302a3b;--flloro-accent:#a855f7;--flloro-accent-light:#c084fc;--flloro-text:#f5f3fa;--flloro-muted:#aaa5b5}
@@ -200,6 +193,16 @@ html:not([data-theme="dark"]) .bottom-nav .active{color:#427a38}
 .flloro-signature strong,.brand-signature strong{color:#c084fc!important}
 :focus-visible{outline-color:#a855f7}
 html[data-theme=dark]{color-scheme:dark;--bg:#09090b;--surface:#141416;--surface2:#1e1b25;--ink:#f5f3fa;--muted:#aaa5b5;--line:#302a3b;--green:#a855f7;--green-dark:#c084fc;--green-tint:#2b1d3c;--shadow:0 12px 30px #0004}html[data-theme=dark] body{background:#09090b!important;color:#f5f3fa!important}html[data-theme=dark] :is(.sidebar,.sidebar-foot,.card,.stat-card,.modal,.month-picker,.bottom-nav){background:#141416!important;color:#f5f3fa!important;border-color:#302a3b!important}html[data-theme=dark] :is(.stat-card.emphasis,.summary-strip,.nav-link.active,.nav-link:hover,.heading-chip,.filter-select){background:#21172f!important;color:#e9d5ff!important;border-color:#40354e!important}html[data-theme=dark] :is(.brand-mark,.btn-primary){background:#7c3aed!important;color:#fff!important;border-color:#a855f7!important}html[data-theme=dark] :is(.nav-link.active,.nav-link.active .icon,.bottom-nav button.active){color:#c084fc!important}html[data-theme=dark] :is(.brand small,.sidebar-foot p,.nav-link){color:#aaa5b5}html[data-theme=dark] :is(input:not([type=checkbox]):not([type=radio]),select,textarea){color:#f5f3fa;border-color:#40354e}html:not([data-theme=dark]){--green:#7c3aed;--green-dark:#6d28d9;--green-tint:#ede9fe}html:not([data-theme=dark]) :is(.brand-mark,.btn-primary){background:#7c3aed!important;color:white!important;border-color:#7c3aed!important}
+</style>
+<style id="flloro-footer-identity">
+.flloro-footer{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;margin:12px auto 0;padding:20px 16px max(24px,env(safe-area-inset-bottom));width:100%;box-sizing:border-box;text-align:center;background:transparent;border:0;line-height:1.25;text-transform:none}
+.flloro-footer-mark{display:block;width:28px;height:3px;border-radius:2px;background:#c000ff}
+.flloro-footer-word{display:block;color:#686875;font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-size:17.6px;font-weight:400;letter-spacing:-.025em;line-height:1.25;text-transform:none}
+.flloro-footer-word strong{color:#29292f;font-family:inherit;font-size:inherit;font-weight:600;letter-spacing:inherit;text-transform:none}
+html[data-theme="light"] .flloro-footer-word,body[data-theme="light"] .flloro-footer-word{color:#686875}
+html[data-theme="light"] .flloro-footer-word strong,body[data-theme="light"] .flloro-footer-word strong{color:#29292f}
+html[data-theme="dark"] .flloro-footer-word,body[data-theme="dark"] .flloro-footer-word{color:#a1a1aa}
+html[data-theme="dark"] .flloro-footer-word strong,body[data-theme="dark"] .flloro-footer-word strong{color:#ededf0}
 </style>
 </head>
 <body>
@@ -352,7 +355,7 @@ html[data-theme=dark]{color-scheme:dark;--bg:#09090b;--surface:#141416;--surface
             <section class="card settings-card"><span class="icon-circle" style="background:var(--red-tint);color:var(--red)"><svg class="icon"><use href="#i-trash"/></svg></span><h2>Apagar informações</h2><p>Exclua todos os lançamentos e limites armazenados neste navegador. Esta ação é permanente.</p><div class="settings-actions"><button class="btn btn-danger" data-action="erase">Apagar todos os dados</button></div></section>
           </div>
         </section>
-      <div class="flloro-endorsement"><span class="flloro-signature">Uma marca <strong>Flloro Group</strong></span></div></main>
+      <div class="flloro-footer" aria-label="Flloro Group"><span class="flloro-footer-mark" aria-hidden="true"></span><span class="flloro-footer-word"><strong>Flloro</strong> <span>Group</span></span></div></main>
     </div>
   </div>
   <nav class="bottom-nav" aria-label="Navegação para dispositivos móveis">
